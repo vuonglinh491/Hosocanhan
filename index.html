@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Giới thiệu bản thân - Ngô Vương Linh</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header class="site-header">
+        <div class="header-intro">
+            <h1 class="profile-name">Xin chào, mình tên là Ngô Vương Linh</h1>
+            <p class="profile-subtitle">Mình là sinh viên năm 4 trường Đại học PHENIKAA</p>
+        </div>
+
+        <nav class="main-nav" aria-label="Điều hướng chính">
+            <ul class="nav-list">
+                <li class="nav-item"><a href="#gioi-thieu" class="nav-link">Giới thiệu</a></li>
+                <li class="nav-item"><a href="#lich-hoc" class="nav-link">Lịch học</a></li>
+                <li class="nav-item"><a href="#lien-he" class="nav-link">Liên hệ</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="main-content">
+        <section id="gioi-thieu" class="section section-about">
+            <h2 class="section-title">Giới thiệu</h2>
+            <figure class="profile-figure">
+                <img src="images/avt.png" alt="Ảnh chân dung của Ngô Vương Linh" class="profile-avatar">
+                <figcaption class="profile-caption">Ngô Vương Linh - Sinh viên năm 4 CNTT</figcaption>
+            </figure>
+            <p class="about-text">
+                Mình là sinh viên năm 4 ngành Công nghệ thông tin tại Đại học PHENIKAA. 
+                Mình có đam mê về lập trình và phát triển phần mềm.
+            </p>
+            <h3 class="subsection-title">Sở thích</h3>
+            <ul class="hobbies-list">
+                <li class="hobby-item">Chơi thể thao</li>
+                <li class="hobby-item">Chơi game</li>
+                <li class="hobby-item">Đọc sách</li>
+            </ul>
+        </section>
+
+        <section id="lich-hoc" class="section section-schedule">
+            <h2 class="section-title">Lịch học</h2>
+            <p class="schedule-desc">Dưới đây là lịch học của mình trong tuần:</p>
+            <table class="schedule-table">
+                <thead>
+                    <tr>
+                        <th scope="col">Thứ</th>
+                        <th scope="col">Giờ học</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Thứ Hai</td>
+                        <td>9h30 - 12h</td>
+                    </tr>
+                    <tr>
+                        <td>Thứ Ba</td>
+                        <td>14h - 17h30</td>
+                    </tr>
+                    <tr>
+                        <td>Thứ Năm</td>
+                        <td>14h - 17h30</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+<!-- 1. Thêm link Dự án vào trong <ul class="nav-list"> -->
+<li class="nav-item"><a href="#du-an" class="nav-link">Dự án</a></li>
+
+<!-- 2. Thêm khối Lưới dự án vào trong <main class="main-content"> -->
+<section id="du-an" class="section section-projects">
+    <h2 class="section-title">Dự án cá nhân</h2>
+    <div class="projects-grid">
+        <article class="project-card">
+            <h3 class="project-title">Trang hồ sơ cá nhân</h3>
+            <p class="project-desc">Xây dựng bằng HTML5 ngữ nghĩa và CSS thuần, hỗ trợ Dark Mode và Responsive.</p>
+            <a href="#gioi-thieu" class="project-link">Xem chi tiết &rarr;</a>
+        </article>
+
+        <article class="project-card">
+            <h3 class="project-title">Bảng lịch học tuần</h3>
+            <p class="project-desc">Quản lý thời khóa biểu trực quan bằng thẻ table chuẩn Accessibility.</p>
+            <a href="#lich-hoc" class="project-link">Xem chi tiết &rarr;</a>
+        </article>
+
+        <article class="project-card">
+            <h3 class="project-title">Form liên hệ</h3>
+            <p class="project-desc">Thiết kế biểu mẫu gọn gàng, hỗ trợ phím Tab đầy đủ trên cả điện thoại.</p>
+            <a href="#lien-he" class="project-link">Xem chi tiết &rarr;</a>
+        </article>
+    </div>
+</section>
+        <section id="lien-he" class="section section-contact">
+            <h2 class="section-title">Liên hệ</h2>
+            <p class="contact-text">
+                Nếu bạn có bất kỳ câu hỏi nào, vui lòng liên hệ với mình qua email: 
+                <a href="mailto:vann48113@gmail.com" class="contact-link">vann48113@gmail.com</a> 
+                hoặc qua số điện thoại: 
+                <a href="tel:0393860031" class="contact-link">0393860031</a>.
+            </p>
+
+            <form action="#" method="post" class="contact-form">
+                <div class="form-group">
+                    <label for="sender-name" class="form-label">Tên của bạn:</label>
+                    <input type="text" id="sender-name" name="name" class="form-input" required placeholder="Nhập tên của bạn">
+                </div>
+
+                <div class="form-group">
+                    <label for="sender-email" class="form-label">Email:</label>
+                    <input type="email" id="sender-email" name="email" class="form-input" required placeholder="example@gmail.com">
+                </div>
+
+                <div class="form-group">
+                    <label for="sender-message" class="form-label">Lời nhắn:</label>
+                    <textarea id="sender-message" name="message" rows="4" class="form-textarea" required placeholder="Nhập lời nhắn..."></textarea>
+                </div>
+
+                <button type="submit" class="btn-submit">Gửi tin nhắn</button>
+            </form>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <p class="copyright">&copy; 2026 Ngô Vương Linh. Sinh viên Đại học PHENIKAA.</p>
+    </footer>
+</body>
+</html>
